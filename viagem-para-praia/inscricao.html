@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscrição | Bora pra Praia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Shrikhand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-pagina="inscricao">
+<header class="topo">
+  <a class="marca" href="inicio.html">Bora pra Praia</a>
+  <nav><a href="inicio.html">Início</a><a href="inscricao.html">Inscrição</a><button type="button" id="sair">Sair</button></nav>
+</header>
+<main class="inscricao">
+  <div class="inscricao-titulo">
+    <h1>Faça sua inscrição</h1>
+    <p>Sua passagem vai sendo montada enquanto você preenche.</p>
+  </div>
+  <form id="form-viagem">
+    <fieldset>
+      <legend>Quem vai viajar</legend>
+      <label>Nome do responsável pela inscrição<input name="nome" required minlength="3" autocomplete="name"></label>
+      <label>Celular com DDD<input name="celular" type="tel" inputmode="numeric" autocomplete="tel" required placeholder="(19) 90000-0000" maxlength="15"></label>
+      <div class="dupla">
+        <label>Adultos e jovens (12+)<input type="number" name="adultos" min="1" max="6" value="1" required></label>
+        <label>Crianças (6 a 11)<input type="number" name="criancas" min="0" max="5" value="0" required></label>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Destino e data</legend>
+      <label>Praia<select name="destino" required></select></label>
+      <div id="datas" class="opcoes"></div>
+    </fieldset>
+    <fieldset>
+      <legend>Adicionais, por pessoa e por viagem</legend>
+      <div id="extras" class="opcoes"></div>
+    </fieldset>
+    <fieldset>
+      <legend>Pagamento</legend>
+      <div class="opcoes">
+        <label class="opcao"><input type="radio" name="pagamento" value="pix" checked><span>Pix, com 5% de desconto</span></label>
+        <label class="opcao"><input type="radio" name="pagamento" value="cartao"><span>Cartão, em 3x sem juros</span></label>
+      </div>
+      <label class="aceite"><input type="checkbox" name="aceite" required><span>Confirmo os dados. Se houver menor de 18 anos, levarei a autorização do responsável.</span></label>
+    </fieldset>
+    <button class="botao">Confirmar inscrição</button>
+  </form>
+
+  <aside class="passagem" aria-label="Resumo da sua passagem">
+    <div class="passagem-topo">
+      <span>Passagem para</span>
+      <strong id="p-destino">escolha a praia</strong>
+    </div>
+    <dl>
+      <div><dt>Passageiro</dt><dd id="p-nome"></dd></div>
+      <div><dt>Data</dt><dd id="p-data"></dd></div>
+      <div><dt>Lugares</dt><dd id="p-lugares"></dd></div>
+    </dl>
+    <ul id="p-itens"></ul>
+    <div class="passagem-total">
+      <span>Total</span>
+      <strong id="p-total">R$ 0,00</strong>
+      <small id="p-parcela"></small>
+    </div>
+    <p id="carimbo" class="carimbo" hidden>Inscrito!</p>
+    <div id="pos" role="status" hidden>
+      <p>Inscrição salva neste navegador.</p>
+      <a class="botao" href="inicio.html#inscricoes">Ver minhas inscrições</a>
+    </div>
+  </aside>
+</main>
+<footer>Projeto escolar, sem venda real. Nenhum pagamento é cobrado.</footer>
+<script src="js/app.js"></script>
+</body>
+</html>

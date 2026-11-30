@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Início | Bora pra Praia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Shrikhand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-pagina="inicio">
+<header class="topo">
+  <a class="marca" href="inicio.html">Bora pra Praia</a>
+  <nav><a href="inicio.html">Início</a><a href="inscricao.html">Inscrição</a><button type="button" id="sair">Sair</button></nav>
+</header>
+<main>
+  <section class="capa">
+    <div class="sol" aria-hidden="true"></div>
+    <div class="capa-texto">
+      <h1>Boas-vindas, <span id="nome-usuario">viajante</span>!</h1>
+      <p>O verão 2027 já tem data marcada. Escolha a praia e faça a sua inscrição.</p>
+      <a class="botao" href="inscricao.html">Inscrever-me na viagem</a>
+      <p id="contagem" class="contagem"></p>
+    </div>
+    <svg class="guardasol" viewBox="0 0 200 220" aria-hidden="true">
+  <path d="M100 70 L128 212" stroke="#102a43" stroke-width="7" stroke-linecap="round"/>
+  <path d="M8 98 C16 -8 184 -8 192 98 Q169 78 146 98 Q123 78 100 98 Q77 78 54 98 Q31 78 8 98Z" fill="#ff4d5e" stroke="#102a43" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M100 19 C70 30 55 60 54 98 Q77 78 100 98Z M100 19 C130 30 145 60 146 98 Q169 78 192 98 C186 45 147 19 100 19Z" fill="#fff6e0" opacity=".92"/>
+</svg>
+    <div class="ondas" aria-hidden="true"><i></i><i></i><i></i></div>
+  </section>
+
+  <section class="faixa">
+    <h2>Para onde vamos?</h2>
+    <div id="destinos" class="destinos"></div>
+    <p class="nota">Valores por adulto, com transporte de ida e volta. Na viagem de Ubatuba, a pousada com café da manhã está incluída. Crianças de 6 a 11 anos pagam 70%. Preços e datas fictícios, criados para o projeto.</p>
+  </section>
+
+  <section class="mar">
+    <div>
+      <h2>Como é o dia</h2>
+      <p>Horários da ida. Na volta, o ônibus sai da praia às 17h.</p>
+      <ol class="roteiro">
+        <li><time>04h45</time> Encontro em frente à escola</li>
+        <li><time>05h00</time> Saída do ônibus</li>
+        <li><time>Manhã</time> Chegada e praia livre</li>
+        <li><time>17h00</time> Embarque para a volta</li>
+      </ol>
+      <p>O horário de chegada depende do destino e do trânsito.</p>
+    </div>
+    <div>
+      <h2>Monte sua mochila</h2>
+      <p>Toque no que você já separou.</p>
+      <ul id="mochila" class="mochila"></ul>
+      <p id="mochila-status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="faixa minhas">
+    <h2>Minhas inscrições</h2>
+    <div id="inscricoes"></div>
+  </section>
+</main>
+<footer>Menores de 18 anos precisam de autorização do responsável. Projeto escolar, sem venda real.</footer>
+<script src="js/app.js"></script>
+</body>
+</html>

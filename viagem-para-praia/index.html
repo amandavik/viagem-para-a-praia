@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entrar | Bora pra Praia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Shrikhand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-pagina="login" class="pg-login">
+<main class="postal">
+  <section class="postal-cena">
+    <div class="sol" aria-hidden="true"></div>
+    <h1>Bora pra Praia</h1>
+    <p>Excursões de verão 2027. Entre na sua conta e garanta o seu lugar no ônibus.</p>
+    <svg class="guardasol" viewBox="0 0 200 220" aria-hidden="true">
+  <path d="M100 70 L128 212" stroke="#102a43" stroke-width="7" stroke-linecap="round"/>
+  <path d="M8 98 C16 -8 184 -8 192 98 Q169 78 146 98 Q123 78 100 98 Q77 78 54 98 Q31 78 8 98Z" fill="#ff4d5e" stroke="#102a43" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M100 19 C70 30 55 60 54 98 Q77 78 100 98Z M100 19 C130 30 145 60 146 98 Q169 78 192 98 C186 45 147 19 100 19Z" fill="#fff6e0" opacity=".92"/>
+</svg>
+    <div class="ondas" aria-hidden="true"><i></i><i></i><i></i></div>
+  </section>
+  <section class="postal-verso">
+    <div class="abas" role="group" aria-label="Escolha entre entrar e criar conta">
+      <button type="button" data-aba="entrar" aria-pressed="true">Entrar</button>
+      <button type="button" data-aba="cadastro" aria-pressed="false">Criar conta</button>
+    </div>
+    <form id="form-entrar" class="linhas">
+      <label>E-mail<input type="email" name="email" autocomplete="email" required></label>
+      <label>Senha<input type="password" name="senha" autocomplete="current-password" required></label>
+      <button class="botao">Entrar</button>
+      <p class="aviso" role="alert"></p>
+    </form>
+    <form id="form-cadastro" class="linhas" hidden>
+      <label>Nome completo<input name="nome" autocomplete="name" required minlength="3"></label>
+      <label>E-mail<input type="email" name="email" autocomplete="email" required></label>
+      <label>Senha (mínimo de 6 caracteres)<input type="password" name="senha" autocomplete="new-password" required minlength="6"></label>
+      <label>Repita a senha<input type="password" name="confirma" autocomplete="new-password" required minlength="6"></label>
+      <button class="botao">Criar conta</button>
+      <p class="aviso" role="alert"></p>
+    </form>
+    <p class="nota">Projeto escolar de demonstração: a conta fica salva somente neste navegador. Não use uma senha de verdade.</p>
+  </section>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>
